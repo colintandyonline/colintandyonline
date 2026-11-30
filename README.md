@@ -28,6 +28,7 @@ My focus is on agents that can understand a goal, work through real systems, mai
 |:--|:--|:--|
 | **Gandalf** | Voice-led AI assistant working towards goal-driven Android task execution and on-screen interaction | Active development |
 | **CTDG Command Centre** | Operational workspace for AI teams, governance, automation, intelligence and system monitoring | Active development |
+| **CTDG Cyber Security** | Evidence-led defensive security engineering, attack-surface assessment and AI-agent security | Private prototype development; not yet commercially available |
 | **CTDG Managed AI Platform** | Multi-tenant platform for managed AI operations, client workspaces and operator control | Active development |
 | **Cora** | CTDG's conversational AI receptionist for voice enquiries and lead capture | Live on our website; ongoing improvements |
 | **Digital Bookshelf** | Digital publishing, commerce and content operations | Active business |
@@ -57,6 +58,10 @@ We maintain public source showcases alongside private canonical development repo
 **[Explore public repositories](https://github.com/colintandyonline?tab=repositories)** · **[CTDG live demonstrations](https://ctdigital.group/interactive/services-tour)**
 
 <sub>Verified public GitHub snapshot, 25 November 2026. Original repositories and upstream research forks are counted separately. Private operational metrics are excluded.</sub>
+
+### Cyber security and resilient infrastructure
+
+CTDG Cyber Security is our dedicated defensive engineering initiative, developing evidence-led security assessment, governed AI-agent controls and operational resilience. Internal validation precedes managed service release. Private source and operational evidence remain protected.
 
 ### Agent interoperability and open-source development
 
